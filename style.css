@@ -1,0 +1,88 @@
+/* ============ GENERAL STYLING ============ */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #050A07;
+    color: #FFFFFF;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ============ LINKS ============ */
+
+a {
+    color: #3DDC6B;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:visited {
+    color: #3DDC6B;
+}
+
+a:hover {
+    color: #9CF0B5;
+}
+
+a:active {
+    color: #9CF0B5;
+}
+
+/* ============ BUTTON HOVER EFFECT ============ */
+
+table[bgcolor="#2FBF5E"] {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+table[bgcolor="#2FBF5E"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(47, 191, 94, 0.22);
+}
+
+/* ============ RESPONSIVE DESIGN ============ */
+
+@media (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    table[width="92%"] {
+        width: 96% !important;
+    }
+
+    table {
+        max-width: 100%;
+    }
+
+    td {
+        overflow-wrap: anywhere;
+    }
+
+    svg {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+/* ============ REDUCED MOTION ============ */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+    }
+}
